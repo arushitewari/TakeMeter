@@ -1,0 +1,12 @@
+{
+  "baseline_accuracy": 0.9677,
+  "finetuned_accuracy": 0.6774,
+  "improvement": -0.2903,
+  "test_set_size": 31,
+  "label_map": {
+    "analysis": 0,
+    "hot_take": 1,
+    "reaction": 2
+  },
+  "model": "distilbert-base-uncased"
+}
